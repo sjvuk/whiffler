@@ -1,0 +1,9 @@
+[project]
+name = "whiffler"
+version = "0.1.0"
+description = "Web scraper application that will fetch data from fragrance sites to compile a database of fragrances and their notes"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "selenium>=4.35.0",
+]
